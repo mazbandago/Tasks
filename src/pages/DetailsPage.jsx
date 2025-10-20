@@ -65,7 +65,7 @@ function DetailsPage() {
                 </p>
                 
                 {/* Link to the main article */}
-                <div className="text-sm text-gray-500 border-t pt-4 flex justify-between items-center">
+                <div className="text-sm text-gray-500 border-t pt-4 flex justify-between items-center space-x-4">
                     <p>Published: <span className='font-extrabold text-gray-900'>{new Date(result.pubDate).toLocaleDateString()}</span></p>
                     <p>Author:<span className='font-extrabold text-gray-900'>{result.creator}</span></p>
                     <a 
