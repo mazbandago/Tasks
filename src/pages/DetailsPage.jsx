@@ -19,6 +19,7 @@ function DetailsPage() {
     });
 
     const result = results && results.find((r) => r.article_id === articleId);
+    console.log(result)
 
     if (isLoading) {
         return <div className="p-10 text-center text-lg text-indigo-600">Loading Article Details...</div>;

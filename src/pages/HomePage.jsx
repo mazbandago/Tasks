@@ -13,6 +13,7 @@ const{data:results, loading, error} = useQuery({
     cacheTime: 60 * 1000 * 2
    
 })
+
   return (
     <div>
       <Navbar />
