@@ -1,5 +1,4 @@
 import React, { useState } from 'react'
-import Navbar from '../components/Navbar';
 
 function SignInForm() {
   const[formData,setFormData] = useState({fullName:"",email:"",password:""});
@@ -41,7 +40,6 @@ function SignInForm() {
   return (
   <>
     <div className='bg-gray-300 min-h-screen'>
-      <Navbar />
       <div className='p-4 mx-auto max-w-4xl'>
         <h2 className='mt-6 font-bold text-2xl text-gray-900 text-center'>ENTER YOUR DETAILS TO LOGIN</h2>
         {message && <p className="mt-4 text-center text-xl font-bold text-green-600">{message}</p>}
