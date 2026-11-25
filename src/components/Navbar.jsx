@@ -14,7 +14,7 @@ function Navbar() {
   const closeMenu = () => setIsOpen(false);
 
   return (
-    <nav className="bg-indigo-700 shadow-md p-4 rounded-t-2xl">
+    <nav className="sticky top-0 z-50 bg-indigo-700 shadow-md p-4 rounded-t-2xl">
       <div className="max-w-6xl mx-auto flex justify-between items-center">
         {/* Brand Logo (still routes to "/" as expected by users) */}
         <Link

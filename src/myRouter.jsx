@@ -22,7 +22,7 @@ const router = createBrowserRouter(
       <Route path="signinform" element={<SignInForm />} />
       <Route path="Details/:id" element={<DetailsPage />} />
 
-      <Route path="/dashboard" element={<DashboardLayout />}>
+      <Route path="dashboard" element={<DashboardLayout />}>
         <Route index element={<FootballPage />} />
         <Route element={<ProtectedRoute />}>
           <Route path="politics" element={<PoliticsPage />} />

@@ -35,7 +35,7 @@ function FootballPage() {
   },[results,searchNews,selectCategory])
 
   return (
-  <div className='min-h-screen bg-gray-300'>
+  <div className=''>
     <div className="max-w-4xl mx-auto p-4 border-0">
       <h1 className='font-bold text-2xl text-gray-800 text-center mx-auto mb-8 mt-8'>Select News Articles Based on Category and Search Input</h1>
       <div className="mb-8 p-6 bg-white rounded-xl shadow-lg border border-gray-500">

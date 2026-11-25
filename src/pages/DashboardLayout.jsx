@@ -4,10 +4,9 @@ import { Outlet } from 'react-router-dom';
 
 function DashboardLayout() {
   return (
-    <div>
+    <div className=' bg-gray-200'>
         <DashboardNav />
         <Outlet />
-        
     </div>
   )
 }
