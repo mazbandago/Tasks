@@ -1,7 +1,8 @@
 import React, { useActionState } from "react";
-import { Navigate } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
 
 function SignInForm() {
+  const navigate = useNavigate()
   const [state, formAction, isPending] = useActionState(
     async (prevData, formData) => {
       const name = formData.get("fullName");
@@ -20,14 +21,16 @@ function SignInForm() {
         }
 
         const result = await response.json();
+        const userName = result.name?? name
+        localStorage.setItem("SignIn", userName )
+        navigate("/dashboard/politics")
+         
         return {
           error: null,
           data: { name: result.name, email: result.email },
         };
-        if(response.ok){
-          localStorage.setItem("SignIn", result.name )
-          Navigate("/politics")
-        }
+          
+        
       } catch (error) {
         return { error: error.message || "Network is not good", data: null };
       }
