@@ -1,6 +1,7 @@
 import { NavLink, useNavigate } from 'react-router-dom';
 
 function DashboardNav() {
+  const userName = localStorage.getItem("SignIn")
   const navigate = useNavigate();
   const dashboardLinks =({ isActive }) =>
             ` text-sm font-semibold px-3 py-1.5 rounded-lg transition duration-150 ${
@@ -10,7 +11,7 @@ function DashboardNav() {
             }`
 
   const handleLogout = () => {
-    localStorage.removeItem("isLoggedIn");
+    localStorage.removeItem("SignIn");
     navigate("/signinform");
   };
 
@@ -20,6 +21,12 @@ function DashboardNav() {
         <NavLink to="." end className={dashboardLinks}>Football</NavLink>
         <NavLink to="politics" className={dashboardLinks}>Politics</NavLink>
       </div>
+      {userName? (
+        <div className='p-2'>
+        <h1 className="text-2xl font-bold text-gray-900">
+          Welcome{userName ? `: ${userName}` : ""}!
+        </h1>
+      </div>) : null}
       <button onClick={handleLogout} className="text-sm font-semibold px-3 py-1.5 rounded-lg bg-red-700 text-white shadow transition duration-150 cursor-pointer">Logout</button>
     </nav>
   );
