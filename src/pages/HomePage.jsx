@@ -1,7 +1,7 @@
-import React from 'react';
-import { useQuery } from '@tanstack/react-query';
-import fetchTasks from '../Api';
-import GeneralCard from '../components/GeneralCard';
+import React from "react";
+import { useQuery } from "@tanstack/react-query";
+import fetchTasks from "../Api";
+import GeneralCard from "../components/GeneralCard";
 
 function HomePage() {
   const {
@@ -9,7 +9,7 @@ function HomePage() {
     isPending,
     isError,
   } = useQuery({
-    queryKey: ['results'],
+    queryKey: ["results"],
     queryFn: fetchTasks,
     staleTime: 60 * 1000 * 1,
     gcTime: 60 * 1000 * 2,
@@ -29,7 +29,7 @@ function HomePage() {
           </div>
           {results && results.length > 0 && (
             <span className="text-sm text-slate-500">
-              {results.length} {results.length === 1 ? 'article' : 'articles'}
+              {results.length} {results.length === 1 ? "article" : "articles"}
             </span>
           )}
         </header>
@@ -85,12 +85,10 @@ function HomePage() {
 
 export default HomePage;
 
-
 // import React from 'react'
 // import { useQuery } from '@tanstack/react-query';
 // import fetchTasks from '../Api';
 // import GeneralCard from '../components/GeneralCard';
-
 
 // function HomePage() {
 // const{data:results, loading, error} = useQuery({
@@ -98,7 +96,7 @@ export default HomePage;
 //     queryFn: fetchTasks,
 //     staleTime: 60 * 1000 * 1,
 //     cacheTime: 60 * 1000 * 2
-   
+
 // })
 
 //   return (

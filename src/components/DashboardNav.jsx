@@ -23,9 +23,9 @@ function DashboardNav() {
       </div>
       {userName? (
         <div className='p-2'>
-        <h1 className="text-2xl font-bold text-gray-900">
-          Welcome{userName ? `: ${userName}` : ""}!
-        </h1>
+        <h3 className="text-sm font-bold text-gray-900 sm:text-2xl">
+          Welcome{userName ? `: ${userName.toUpperCase()}` : ""}!
+        </h3>
       </div>) : null}
       <button onClick={handleLogout} className="text-sm font-semibold px-3 py-1.5 rounded-lg bg-red-700 text-white shadow transition duration-150 cursor-pointer">Logout</button>
     </nav>
