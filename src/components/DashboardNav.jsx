@@ -16,18 +16,21 @@ function DashboardNav() {
   };
 
   return (
-    <nav className=" sticky top-0 z-50 p-4 bg-gray-400 flex items-center justify-between ">
-      <div className='flex gap-4'>
-        <NavLink to="." end className={dashboardLinks}>Football</NavLink>
-        <NavLink to="politics" className={dashboardLinks}>Politics</NavLink>
-      </div>
+    <nav className=" sticky top-0 z-50 p-4 bg-gray-400  ">
       {userName? (
-        <div className='p-2'>
+      <div className='p-2 mb-3'>
         <h3 className="text-sm font-bold text-gray-900 sm:text-2xl">
           Welcome{userName ? `: ${userName.toUpperCase()}` : ""}!
         </h3>
       </div>) : null}
-      <button onClick={handleLogout} className="text-sm font-semibold px-3 py-1.5 rounded-lg bg-red-700 text-white shadow transition duration-150 cursor-pointer">Logout</button>
+      <div className='flex items-center justify-between'>
+        <div className='flex gap-4'>
+          <NavLink to="." end className={dashboardLinks}>Football</NavLink>
+          <NavLink to="politics" className={dashboardLinks}>Politics</NavLink>
+        </div>
+        
+        <button onClick={handleLogout} className="text-sm font-semibold px-3 py-1.5 rounded-lg bg-red-700 text-white shadow transition duration-150 cursor-pointer">Logout</button>
+      </div>
     </nav>
   );
 }
