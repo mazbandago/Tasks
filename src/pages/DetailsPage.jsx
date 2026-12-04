@@ -132,7 +132,7 @@ function DetailsPage() {
       <div className="max-w-3xl mx-auto">
         <nav aria-label="Breadcrumb" className="mb-6">
           <Link
-            to="/"
+            to="/generalnews"
             className="group inline-flex items-center gap-2 rounded-lg py-1.5 pr-3 text-sm font-semibold text-slate-600 hover:text-blue-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 transition-colors"
           >
             <span
